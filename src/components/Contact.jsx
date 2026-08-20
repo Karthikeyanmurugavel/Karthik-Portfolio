@@ -1,11 +1,12 @@
 import { useEffect, useRef } from 'react';
 
 const ROLES = [
+  'ML / AI Engineer',
+  'LLM & RAG Engineer',
+  'Deep Learning Engineer',
+  'NLP Engineer',
   'Full Stack Developer',
-  'Backend Developer',
-  'Frontend Engineer',
-  'Startup Collaborator',
-  'Open to International Roles',
+  'Open to India & Remote',
 ];
 
 export default function Contact() {
@@ -30,7 +31,8 @@ export default function Contact() {
           Something <span className="accent">Great.</span>
         </h2>
         <p className="contact-subtitle reveal reveal-delay-2">
-          I'm currently open to full-time roles, freelance projects, and exciting startup collaborations.
+          I'm open to entry-level <strong>ML/AI Engineer</strong> roles across India and remote —
+          and to freelance or startup work where the model has to actually reach production.
           Drop me a message — I respond within 24 hours.
         </p>
 

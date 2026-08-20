@@ -2,32 +2,32 @@ import { useEffect, useRef } from 'react';
 import { useTypewriter } from '../hooks/useTypewriter';
 
 const PHRASES = [
-  'reliable, scalable web applications.',
-  'intelligent AI-powered systems.',
-  'clean, production-ready backends.',
-  'full-stack solutions that perform.',
-  'automation that works while you sleep.',
+  'LLM systems that run fully offline.',
+  'RAG pipelines you can actually trust.',
+  'deep learning models that generalise.',
+  'NLP that understands intent, not keywords.',
+  'intelligent systems, shipped end to end.',
 ];
 
 const FLOATING_BADGES = [
-  { label: 'Java',        top: '18%', left: '8%',  delay: '0s'    },
-  { label: 'Spring Boot', top: '30%', left: '5%',  delay: '0.6s'  },
+  { label: 'PyTorch',     top: '18%', left: '8%',  delay: '0s'    },
+  { label: 'TensorFlow',  top: '30%', left: '5%',  delay: '0.6s'  },
   { label: 'Python',      top: '55%', left: '7%',  delay: '1.2s'  },
-  { label: 'Ollama LLM',  top: '70%', left: '10%', delay: '0.3s'  },
-  { label: 'ReactJS',     top: '15%', right: '7%', delay: '0.9s'  },
+  { label: 'LLaMA 3',     top: '70%', left: '10%', delay: '0.3s'  },
+  { label: 'BERT',        top: '15%', right: '7%', delay: '0.9s'  },
   { label: 'RAG',         top: '32%', right: '5%', delay: '1.5s'  },
-  { label: 'Selenium',    top: '50%', right: '6%', delay: '0.4s'  },
-  { label: 'MySQL',       top: '66%', right: '8%', delay: '1.1s'  },
-  { label: 'n8n',         top: '80%', right: '5%', delay: '0.7s'  },
-  { label: 'Git',         top: '82%', left: '8%',  delay: '1.8s'  },
+  { label: 'ChromaDB',    top: '50%', right: '6%', delay: '0.4s'  },
+  { label: 'scikit-learn',top: '66%', right: '8%', delay: '1.1s'  },
+  { label: 'Ollama',      top: '80%', right: '5%', delay: '0.7s'  },
+  { label: 'Spring Boot', top: '82%', left: '8%',  delay: '1.8s'  },
 ];
 
 const TERMINAL_LINES = [
-  { text: '$ jarvis --start',              color: 'var(--accent)' },
-  { text: '> Loading Llama 3 model…',      color: '#888'          },
-  { text: '> Speech engine ready.',        color: '#888'          },
-  { text: '> 12 modules initialised.',     color: '#888'          },
-  { text: '✓ JARVIS 2.0 online.',          color: '#4ade80'       },
+  { text: '$ rag-assistant --ask "termination clause?"', color: 'var(--accent)' },
+  { text: '> embedding query · all-MiniLM-L6-v2',        color: '#888'          },
+  { text: '> retrieved 4 chunks · hit@4 100%',           color: '#888'          },
+  { text: '> LLaMA 3.2 (local) · grounded answer',       color: '#888'          },
+  { text: '✓ answered — cited p.12, p.13.',              color: '#4ade80'       },
 ];
 
 export default function Hero() {
@@ -75,7 +75,7 @@ export default function Hero() {
           <div className="reveal">
             <div className="hero-badge">
               <span className="hero-badge-dot" />
-              Open to opportunities · Tamil Nadu, India
+              Open to ML/AI Engineer roles · India &amp; Remote
             </div>
           </div>
 
@@ -88,9 +88,11 @@ export default function Hero() {
           </div>
 
           <p className="hero-sub reveal reveal-delay-2">
-            Java Full Stack Developer &amp; AI Automation enthusiast. I specialise in{' '}
-            <strong>Spring Boot</strong>, <strong>ReactJS</strong>, and Python-powered systems —
-            including a locally-hosted AI assistant (JARVIS 2.0) running <strong>Llama 3</strong> fully offline.
+            <strong>ML/AI Engineer</strong> building end-to-end intelligent systems —{' '}
+            <strong>LLM &amp; RAG applications</strong>, deep learning pipelines, and NLP.
+            I ship them the whole way: locally-hosted <strong>LLaMA 3</strong> assistants,
+            measured retrieval evaluation, and models served through production-grade
+            backends built on Spring Boot, React and Flutter.
           </p>
 
           <div className="hero-location reveal reveal-delay-2">
@@ -118,8 +120,8 @@ export default function Hero() {
             {/* ── Download Resume ── */}
             <a
               className="btn-resume"
-              href={`${import.meta.env.BASE_URL}Resume__Karthikeyan_M_full_stack_developer.pdf`}
-              download="Resume__Karthikeyan_M_full_stack_developer.pdf"
+              href={`${import.meta.env.BASE_URL}Karthikeyan_Murugavel_ML_AI_Engineer_Resume.pdf`}
+              download="Karthikeyan_Murugavel_ML_AI_Engineer_Resume.pdf"
               aria-label="Download Karthikeyan's Resume PDF"
             >
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
@@ -146,20 +148,20 @@ export default function Hero() {
           {/* ── Stats strip ── */}
           <div className="hero-stats reveal reveal-delay-4">
             <div>
-              <div className="hero-stat-num">5+</div>
-              <div className="hero-stat-label">Projects Built</div>
+              <div className="hero-stat-num">81.5%</div>
+              <div className="hero-stat-label">ROC-AUC · DL Pipeline</div>
+            </div>
+            <div>
+              <div className="hero-stat-num">100%</div>
+              <div className="hero-stat-label">Retrieval Hit@4 · RAG</div>
+            </div>
+            <div>
+              <div className="hero-stat-num">6</div>
+              <div className="hero-stat-label">Flagship Projects</div>
             </div>
             <div>
               <div className="hero-stat-num">280+</div>
               <div className="hero-stat-label">Problems Solved</div>
-            </div>
-            <div>
-              <div className="hero-stat-num">3 mo</div>
-              <div className="hero-stat-label">Internship</div>
-            </div>
-            <div>
-              <div className="hero-stat-num">12</div>
-              <div className="hero-stat-label">JARVIS Modules</div>
             </div>
           </div>
         </div>
@@ -171,7 +173,7 @@ export default function Hero() {
               <span className="t-dot t-red" />
               <span className="t-dot t-yellow" />
               <span className="t-dot t-green" />
-              <span className="terminal-title">jarvis_v2 — bash</span>
+              <span className="terminal-title">enterprise_rag — bash</span>
             </div>
             <div className="terminal-body">
               {TERMINAL_LINES.map((line, i) => (
@@ -191,7 +193,7 @@ export default function Hero() {
 
           {/* Mini skill pills under the terminal */}
           <div className="hero-tech-strip reveal reveal-delay-3">
-            {['Java', 'Spring Boot', 'ReactJS', 'Python', 'Ollama', 'Selenium', 'MySQL', 'n8n'].map((t) => (
+            {['Python', 'TensorFlow', 'PyTorch', 'scikit-learn', 'LangChain', 'ChromaDB', 'Streamlit', 'Docker'].map((t) => (
               <span className="hero-tech-pill" key={t}>{t}</span>
             ))}
           </div>

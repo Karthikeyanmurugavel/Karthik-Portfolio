@@ -2,11 +2,13 @@ import { useEffect, useRef } from 'react';
 import SectionMatrixBg from './SectionMatrixBg';
 
 const ACHIEVEMENTS = [
-  { icon: '🎓', title: 'QSpiders Training', desc: 'Completed Java Full Stack Development Program' },
-  { icon: '💼', title: 'Zidio Internship', desc: '3-month internship at Zidio Software Development' },
+  { icon: '🏆', title: 'Hackathon Finalist', desc: 'IIIT, 2025' },
+  { icon: '🎓', title: 'Data Science & AI', desc: 'Advanced Program, FITA Academy — expected 2026' },
+  { icon: '☕', title: 'Java Full Stack', desc: 'QSpiders — Mar 2023 to Sep 2024' },
+  { icon: '💼', title: 'Zidio Internship', desc: '3 months full-stack at Zidio Software Development' },
+  { icon: '💻', title: '380+ Problems Solved', desc: '100+ on LeetCode · 280+ on Unstop' },
+  { icon: '🚀', title: '9 Projects Shipped', desc: '6 ML/AI & production builds, plus full-stack foundation work' },
   { icon: '⚽', title: 'Professional Football', desc: 'Tambaram 1st Division — competing at district level' },
-  { icon: '💻', title: '280+ Problems Solved', desc: 'Competitive coding on Unstop platform' },
-  { icon: '🚀', title: '5+ Projects Built', desc: 'Full stack & automation projects built independently' },
 ];
 
 export default function About() {
@@ -30,29 +32,38 @@ export default function About() {
           <div>
             <div className="section-label about-label reveal">About Me</div>
             <h2 className="about-heading reveal reveal-delay-1">
-              Engineer by choice.<br />
-              <span style={{ color: 'var(--accent)' }}>Footballer</span> by passion.
+              I build the model.<br />
+              And I <span style={{ color: 'var(--accent)' }}>ship</span> it.
             </h2>
             <p className="about-text reveal reveal-delay-2">
-              I'm a <span className="about-highlight">B.Tech Civil Engineering graduate</span> who made a deliberate pivot
-              into software development — driven by a genuine passion for problem-solving and building systems that matter.
+              I'm an <span className="about-highlight">ML/AI Engineer</span> based in Chennai, working across
+              LLM and RAG applications, deep learning pipelines, and NLP. My work runs on measured results —
+              <span className="about-highlight"> 81.5% ROC-AUC</span> on a deep learning diagnostic pipeline,
+              <span className="about-highlight"> 100% retrieval hit@4</span> with 100% correct refusals on a
+              locally-hosted RAG assistant — not on adjectives.
             </p>
             <p className="about-text reveal reveal-delay-2">
-              After completing a structured <span className="about-highlight">Java Full Stack program at QSpiders</span>,
-              I took my skills into a real-world environment through a{' '}
-              <span className="about-highlight">3-month internship at Zidio Software Development</span>, contributing to
-              a production task management application across both frontend and backend layers.
+              I came to this from an unusual direction: a{' '}
+              <span className="about-highlight">B.Tech in Civil Engineering</span> (Bharath Institute, 2018–2022),
+              then a deliberate move into software. I'm currently completing an{' '}
+              <span className="about-highlight">Advanced Program in Data Science &amp; AI at FITA Academy</span>{' '}
+              (expected 2026). Engineering a structure and engineering a model demand the same thing —
+              you respect the constraints, or it fails under load.
             </p>
             <p className="about-text reveal reveal-delay-3">
-              I've solved <span className="about-highlight">280+ coding problems on Unstop</span>,
-              sharpening my logical thinking, algorithmic speed, and ability to write efficient code
-              under pressure. I approach software the same way I approach sport: with discipline,
-              consistency, and a relentless drive to improve.
+              Before ML, I trained as a full-stack developer through the{' '}
+              <span className="about-highlight">Java Full Stack program at QSpiders</span>, then spent a{' '}
+              <span className="about-highlight">3-month internship at Zidio Software Development</span>{' '}
+              shipping a production task management app across both layers in an Agile team. Since then I've
+              built with Spring Boot, React and Flutter — including a live e-commerce app serving real retail
+              customers. That foundation is the reason my models don't stop at a notebook: I can serve them,
+              secure them, and put them in front of users.
             </p>
             <p className="about-text reveal reveal-delay-3">
-              Outside of code, I'm a <span className="about-highlight">professional football player</span> competing
-              in the Tambaram 1st Division — where I've developed the teamwork, strategic thinking,
-              and resilience that I bring directly into engineering.
+              I've solved <span className="about-highlight">100+ problems on LeetCode and 280+ on Unstop</span>,
+              and reached the finals of an <span className="about-highlight">IIIT hackathon in 2025</span>.
+              Outside of code I play football in the Tambaram 1st Division — the same discipline,
+              applied where it's more obvious.
             </p>
             <div className="about-links reveal reveal-delay-4">
               <a
@@ -103,8 +114,8 @@ export default function About() {
               ))}
             </div>
             <div className="about-quote reveal reveal-delay-3">
-              "Discipline, teamwork, and consistency aren't just traits I learned on the football pitch —
-              they're the principles I bring to every line of code."
+              "A model that can't be measured isn't finished. I'd rather report a number
+              that's honest than a claim that sounds good."
             </div>
           </div>
         </div>

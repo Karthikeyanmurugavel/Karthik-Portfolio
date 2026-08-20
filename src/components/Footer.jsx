@@ -4,7 +4,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="container">
         <div className="footer-name">
-          <span>KM.</span> — Karthikeyan M
+          <span>KM.</span> — Karthikeyan Murugavel · ML/AI Engineer
         </div>
         <div className="footer-copy">
           © {year} · Built with React &amp; Vite

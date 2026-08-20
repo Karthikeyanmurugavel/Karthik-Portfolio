@@ -2,13 +2,16 @@ import { useEffect, useRef } from 'react';
 
 /**
  * Blurred Matrix code rain — designed specifically for section backgrounds.
- * Denser columns, vivid neon greens, CSS blur applied directly so the
- * foreground content stays sharp and readable.
+ * Denser columns, accent-lime palette shared with MatrixCanvas, CSS blur
+ * applied directly so the foreground content stays sharp and readable.
  *
  * Props:
  *   blurPx   — blur radius in px (default 3)
  *   opacity  — canvas opacity (default 0.35)
  */
+const MASK =
+  'linear-gradient(to bottom, transparent 0%, #000 14%, #000 86%, transparent 100%)';
+
 export default function SectionMatrixBg({ blurPx = 3, opacity = 0.35 }) {
   const canvasRef = useRef(null);
 
@@ -18,6 +21,13 @@ export default function SectionMatrixBg({ blurPx = 3, opacity = 0.35 }) {
     const ctx = canvas.getContext('2d');
 
     const FONT_SIZE = 13;
+
+    // Shared accent palette — must match MatrixCanvas so the rain keeps one hue
+    // across the hero and every section below it.
+    const HEAD = '230, 255, 160'; // pale lime flash
+    const MID  = '200, 245, 66';  // --accent
+    const TAIL = '150, 200, 40';  // deep lime
+
     const CHARS =
       'アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワヲン' +
       '01アBCDEFGHI{}()<>=+*#&@!?/\\|';
@@ -64,19 +74,19 @@ export default function SectionMatrixBg({ blurPx = 3, opacity = 0.35 }) {
           const ch = col.chars[(Math.floor(col.y) + t) % col.chars.length];
 
           if (t === 0) {
-            // Head — bright white-green flash
+            // Head — pale lime flash
             ctx.font        = `bold ${FONT_SIZE}px "JetBrains Mono", monospace`;
-            ctx.fillStyle   = `rgba(220, 255, 150, ${col.bright})`;
+            ctx.fillStyle   = `rgba(${HEAD}, ${col.bright})`;
           } else if (t < 3) {
-            // Near head — vivid neon green
+            // Near head — full accent
             ctx.font        = `${FONT_SIZE}px "JetBrains Mono", monospace`;
             const a = col.bright * (1 - t / col.len) * 0.9;
-            ctx.fillStyle   = `rgba(57, 255, 20, ${a})`;
+            ctx.fillStyle   = `rgba(${MID}, ${a})`;
           } else {
-            // Tail — deep fading green
+            // Tail — deep fading lime
             ctx.font        = `${FONT_SIZE}px "JetBrains Mono", monospace`;
             const a = col.bright * (1 - t / col.len) * 0.55;
-            ctx.fillStyle   = `rgba(0, 180, 40, ${a})`;
+            ctx.fillStyle   = `rgba(${TAIL}, ${a})`;
           }
 
           ctx.fillText(ch, x, yPx);
@@ -119,6 +129,9 @@ export default function SectionMatrixBg({ blurPx = 3, opacity = 0.35 }) {
         height:        '100%',
         opacity,
         filter:        `blur(${blurPx}px)`,
+        // Dissolve into the section instead of ending on a hard line
+        WebkitMaskImage: MASK,
+        maskImage:       MASK,
         pointerEvents: 'none',
         zIndex:        0,
         display:       'block',

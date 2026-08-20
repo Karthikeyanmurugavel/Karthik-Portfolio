@@ -1,8 +1,9 @@
-# Karthikeyan M — Portfolio
+# Karthikeyan Murugavel — Portfolio
 
-A modern, dark-themed developer portfolio built with **React** and **Vite**, featuring Matrix-style animations, a typewriter hero section, and an interactive project showcase.
+A modern, dark-themed portfolio for an **ML/AI Engineer**, built with **React** and **Vite** — Matrix-style animations, a typewriter hero section, and an interactive project showcase.
 
-🔗 **Live Site:** [karthikeyanmurugavel.github.io/Karthik-portfolio](https://karthikeyanmurugavel.github.io/Karthik-portfolio/)
+🔗 **Live Site:** [karthik-portfolio-ivory.vercel.app](https://karthik-portfolio-ivory.vercel.app/)
+🔗 **Mirror:** [karthikeyanmurugavel.github.io/Karthik-portfolio](https://karthikeyanmurugavel.github.io/Karthik-portfolio/)
 
 ---
 
@@ -11,7 +12,7 @@ A modern, dark-themed developer portfolio built with **React** and **Vite**, fea
 - 🎨 **Dark, premium design** with accent green (#C8F542) color scheme
 - 🟢 **Matrix rain animation** — full-screen canvas background with Japanese characters
 - ⌨️ **Typewriter effect** — rotating taglines in the hero section
-- 💼 **Project showcase** — 5 detailed project cards with tech tags, features, and impact
+- 💼 **Project showcase** — 6 flagship project cards with tech tags, metrics and repo links, plus an earlier full-stack strip
 - 📊 **Skills section** — categorized skill cards with animated progress bars
 - 📄 **Resume download** — one-click PDF download button
 - 📱 **Fully responsive** — works on desktop, tablet, and mobile
@@ -88,13 +89,13 @@ src/
 
 ## 👤 About Me
 
-**Karthikeyan M** — Java Full Stack Developer & AI Automation Enthusiast
+**Karthikeyan Murugavel** — ML/AI Engineer · Chennai, Tamil Nadu, India
 
-- 🎓 B.Tech Graduate | QSpiders Java Full Stack Program
-- 💼 3-month internship at Zidio Software Development
-- 🤖 Built JARVIS 2.0 — a 12-module AI assistant running Llama 3 locally
+- 🤖 LLM & RAG applications, deep learning pipelines, NLP — built end to end
+- 🎓 B.Tech Civil Engineering (Bharath Institute, 2018–2022); Advanced Program in Data Science & AI, FITA Academy (expected 2026)
+- ☕ Java Full Stack, QSpiders (Mar 2023 – Sep 2024); 3-month internship at Zidio Software Development
+- 🏆 Hackathon Finalist, IIIT 2025 · 100+ LeetCode · 280+ Unstop problems
 - ⚽ Professional footballer — Tambaram 1st Division
-- 💻 280+ coding problems solved on Unstop
 
 ---
 

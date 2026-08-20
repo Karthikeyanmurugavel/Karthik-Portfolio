@@ -2,64 +2,144 @@ import { useEffect, useRef } from 'react';
 
 const SKILLS = [
   {
-    icon: '⚙️',
-    title: 'Backend Development',
-    items: ['Java', 'Spring Boot', 'Spring MVC', 'Hibernate', 'RESTful APIs', 'MVC Architecture'],
-    bars: [
-      { name: 'Java', pct: 85 },
-      { name: 'Spring Boot', pct: 80 },
-      { name: 'REST API Design', pct: 82 },
-    ],
-  },
-  {
-    icon: '🎨',
-    title: 'Frontend Development',
-    items: ['ReactJS', 'Angular', 'JavaScript', 'TypeScript', 'HTML5', 'CSS3', 'Flutter (Basic)'],
-    bars: [
-      { name: 'ReactJS', pct: 82 },
-      { name: 'JavaScript', pct: 80 },
-      { name: 'Angular', pct: 68 },
-    ],
-  },
-  {
-    icon: '🐍',
-    title: 'Python & AI Automation',
+    icon: '📊',
+    title: 'Machine Learning',
     items: [
-      'Python (Core & OOP)',
-      'Ollama · Local LLM (Llama 3)',
-      'RAG — Retrieval-Augmented Gen.',
-      'Selenium · Browser Automation',
-      'Microsoft Edge-TTS',
-      'Speech Recognition (SpeechRecognition lib)',
-      'BeautifulSoup · Web Scraping',
-      'OS & Subprocess Automation',
-      'Modular / Multi-threaded Design',
+      'Supervised — Logistic Regression, Random Forest',
+      'SVM · Gradient Boosting',
+      'Unsupervised — K-Means, DBSCAN',
+      'Feature Engineering',
+      'Class Imbalance Handling',
+      'Hyperparameter Tuning',
+      'Model Evaluation',
     ],
     bars: [
-      { name: 'Python', pct: 80 },
-      { name: 'Selenium & Automation', pct: 78 },
-      { name: 'LLM Integration (Ollama)', pct: 72 },
+      { name: 'Supervised Learning', pct: 82 },
+      { name: 'Feature Engineering', pct: 78 },
+      { name: 'Model Evaluation', pct: 80 },
     ],
-    note: 'Applied across JARVIS 2.0: 12-module voice-controlled AI assistant running Llama 3 locally.',
+    note: 'Benchmarked 7 classifiers on the ILPD dataset before committing to a deep learning pipeline.',
   },
   {
-    icon: '🗄️',
-    title: 'Databases',
-    items: ['MySQL', 'PostgreSQL', 'Relational Design', 'Query Optimization', 'Normalization', 'Complex Joins'],
-    bars: [
-      { name: 'MySQL', pct: 80 },
-      { name: 'PostgreSQL', pct: 65 },
-      { name: 'Schema Design', pct: 75 },
+    icon: '🧠',
+    title: 'Deep Learning',
+    items: [
+      'Neural Networks · Backpropagation',
+      'BatchNormalization · Dropout',
+      'EarlyStopping · Activation Functions',
+      'Adam / SGD Optimization',
+      'Decision-Threshold Optimization',
+      'Reinforcement Learning — Q-Learning, Policy Optimization',
     ],
+    bars: [
+      { name: 'Neural Networks', pct: 78 },
+      { name: 'Regularization & Tuning', pct: 75 },
+      { name: 'Reinforcement Learning', pct: 55 },
+    ],
+  },
+  {
+    icon: '💬',
+    title: 'NLP',
+    items: [
+      'Transformers',
+      'BERT',
+      'Text Classification',
+      'Sentiment Analysis',
+      'RAG — Retrieval-Augmented Generation',
+      'Speech-to-Text',
+    ],
+    bars: [
+      { name: 'Transformers / BERT', pct: 75 },
+      { name: 'Text Classification', pct: 78 },
+      { name: 'Speech-to-Text', pct: 72 },
+    ],
+  },
+  {
+    icon: '🤖',
+    title: 'LLMs & GenAI',
+    items: [
+      'LLaMA 3 · Ollama',
+      'RAG Pipelines',
+      'ChromaDB (vector store)',
+      'Prompt Engineering',
+      'Evaluation Harnesses',
+      'LangChain',
+    ],
+    bars: [
+      { name: 'RAG Pipelines', pct: 85 },
+      { name: 'Local LLM Deployment', pct: 82 },
+      { name: 'Evaluation & Grounding', pct: 76 },
+    ],
+    note: 'Measured, not assumed: 100% retrieval hit@4 and 100% correct refusals on a ground-truth eval set.',
+  },
+  {
+    icon: '🧰',
+    title: 'Frameworks & Libraries',
+    items: [
+      'TensorFlow / Keras',
+      'PyTorch',
+      'scikit-learn',
+      'NumPy · Pandas',
+      'Matplotlib',
+      'LangChain · Ollama',
+      'Streamlit',
+    ],
+    bars: [
+      { name: 'TensorFlow / Keras', pct: 80 },
+      { name: 'scikit-learn', pct: 82 },
+      { name: 'PyTorch', pct: 68 },
+    ],
+  },
+  {
+    icon: '⌨️',
+    title: 'Programming & Statistics',
+    items: [
+      'Python · Java · JavaScript',
+      'Dart · SQL',
+      'Hypothesis Testing',
+      'IQR / Z-score Outlier Detection',
+      'Bessel-Corrected Variance',
+    ],
+    bars: [
+      { name: 'Python', pct: 85 },
+      { name: 'Java', pct: 80 },
+      { name: 'SQL', pct: 76 },
+    ],
+  },
+  {
+    icon: '⚙️',
+    title: 'Full-Stack (Delivery Foundation)',
+    items: [
+      'Spring Boot · Spring MVC · Hibernate',
+      'REST APIs · JWT Auth',
+      'Node.js',
+      'MySQL · PostgreSQL',
+      'React.js · Angular',
+      'Flutter · Firebase',
+      'HTML / CSS',
+    ],
+    bars: [
+      { name: 'Spring Boot / REST', pct: 80 },
+      { name: 'React.js', pct: 78 },
+      { name: 'Flutter', pct: 72 },
+    ],
+    note: 'The reason models reach users: I can serve, secure and ship what I train.',
   },
   {
     icon: '🛠️',
     title: 'Tools & DevOps',
-    items: ['Git & GitHub', 'Docker', 'Maven', 'Jenkins', 'Postman', 'VS Code', 'Agile / Scrum'],
+    items: [
+      'Git / GitHub · Docker',
+      'Postman · n8n · Vercel',
+      'pytest',
+      'VS Code · Android Studio',
+      'Edge-TTS',
+      'Maven · Agile / Scrum',
+    ],
     bars: [
       { name: 'Git / GitHub', pct: 85 },
-      { name: 'Postman', pct: 80 },
-      { name: 'Docker', pct: 55 },
+      { name: 'pytest', pct: 74 },
+      { name: 'Docker', pct: 62 },
     ],
   },
 ];
@@ -96,7 +176,7 @@ export default function Skills() {
 
         <div className="skills-grid">
           {SKILLS.map((cat, ci) => (
-            <div className={`skill-card reveal reveal-delay-${ci + 1}`} key={cat.title}>
+            <div className={`skill-card reveal reveal-delay-${Math.min(ci + 1, 5)}`} key={cat.title}>
               <div className="skill-card-icon">{cat.icon}</div>
               <div className="skill-card-title">{cat.title}</div>
               <div className="skill-list">
